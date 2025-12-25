@@ -122,6 +122,7 @@ public class TestNgProductTestCase extends TestBase {
 
         Allure.step("Verifying that title count matches the category count.");
         Assert.assertEquals(titleCount, categoryCount, "Title count and category count are not the same.");
+        System.out.println("hello krishna");
     }
 
     // Additional tests can be enhanced similarly with Allure annotations and steps.
